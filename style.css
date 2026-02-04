@@ -1,0 +1,47 @@
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  width: 700px;
+  margin: 40px auto;
+}
+
+
+.box {
+  width: 150px;
+  height: 150px;
+  background: #9b63b7;
+  padding: 10px;
+
+  display: flex; 
+  gap: 8px;
+}
+
+
+.item {
+  width: 26px;
+  height: 26px;
+  background: #ff9c2a;
+  border-radius: 4px;
+}
+
+
+.start {
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.column {
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.end {
+  justify-content: flex-end;
+  align-items: flex-start;
+}
+
+.space {
+  justify-content: space-between;
+  align-items: flex-start;
+}
